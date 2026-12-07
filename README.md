@@ -4,13 +4,13 @@ A VCV Rack 2 module for playing [Raster Weaver](https://meltedelectronics.com/ra
 video synthesizer, from a Rack patch: CV, clocks and audio in Rack move the picture in Raster Weaver. It
 talks to the app over OSC on your network, so you need no MIDI or loopback drivers.
 
-Needs Raster Weaver 0.9.21 or later. Older versions still receive the values, but they don't answer, so
+Needs Raster Weaver 0.9.23 or later. Older versions still receive the values, but they don't answer, so
 names, Learn and the connection light don't work.
 
 ## First run
 
 1. In Raster Weaver, open the **OSC** menu and turn on **Receive OSC on port** (default 9000).
-2. Add **Raster Weaver Link** to your patch. The display shows **RASTER WEAVER 0.9.21 · your computer**
+2. Add **Raster Weaver Link** to your patch. The display shows **RASTER WEAVER 0.9.23 · your computer**
    with a green light once the app answers.
 3. Turn macro knob 1, and macro 1 moves in Raster Weaver.
 
@@ -153,4 +153,5 @@ that the `libwinpthread-1.dll` shipped with Rack 2 lacks, and the plugin then fa
 ## License
 
 Copyright © 2026 Melted Electronics. GPL-3.0-or-later: see `LICENSE`. The panels use Rack's component
-graphics and fonts, which are loaded from your Rack installation and are not part of this plugin.
+graphics, loaded from your Rack installation. The fonts in `res/fonts` (Nunito, Share Tech Mono, DSEG7)
+are under the SIL Open Font License; their licenses are next to them.

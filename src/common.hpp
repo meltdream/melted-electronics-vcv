@@ -22,7 +22,7 @@ const NVGcolor C_INK = nvgRGB(0x1c, 0x19, 0x15);
 const NVGcolor C_OK = nvgRGB(0x57, 0xd1, 0x8b);
 const NVGcolor C_ERR = nvgRGB(0xff, 0x54, 0x66);
 
-// fonts that ship with Rack (loaded from its folder, not distributed with the plugin)
+// fonts, in the plugin's res/fonts (SIL Open Font License; the licenses are next to them)
 const char* const FONT_SANS = "res/fonts/Nunito-Bold.ttf";
 const char* const FONT_MONO = "res/fonts/ShareTechMono-Regular.ttf";
 const char* const FONT_SEG = "res/fonts/DSEG7ClassicMini-Bold.ttf";
@@ -56,7 +56,7 @@ enum Range { RANGE_AUTO, RANGE_UNI, RANGE_BI };
 const std::vector<std::string> RANGE_LABELS = {"Auto", "0 to 10 V", "\xE2\x88\x92" "5 to 5 V"};
 
 // ---- drawing --------------------------------------------------------------------------------------------
-inline std::shared_ptr<window::Font> font(const char* path) { return APP->window->loadFont(asset::system(path)); }
+inline std::shared_ptr<window::Font> font(const char* path) { return APP->window->loadFont(asset::plugin(pluginInstance, path)); }
 
 inline void text(NVGcontext* vg, std::shared_ptr<window::Font> f, float xmm, float ymm, const std::string& s, float sizeMm, NVGcolor col, int align = NVG_ALIGN_CENTER | NVG_ALIGN_MIDDLE, float spacingMm = 0.f) {
 	if (!f) return;

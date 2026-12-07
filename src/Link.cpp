@@ -7,7 +7,7 @@
 // target or GO, so every route is a visible cable. Raster Weaver Targets modules placed to the right add
 // eight targets each (Targets.cpp).
 //
-// The link is two-way. Raster Weaver (0.9.21 and later) answers on the same port: /rw/ping → /rw/pong says
+// The link is two-way. Raster Weaver (0.9.23 and later) answers on the same port: /rw/ping → /rw/pong says
 // it is there (and whether it was restarted, so the values are sent again); /rw/describe gives a control's
 // name and values in its own units; /rw/learn → /rw/learned gives the address of the control touched there.
 //
@@ -808,7 +808,7 @@ struct MainDisplay : Screen {
 
 		if (!module) {   // the module browser
 			dot(C_OK);
-			line(0, "RASTER WEAVER 0.9.21 \xC2\xB7 STUDIO", C_BRAND, NVG_ALIGN_LEFT, x0 + 3.f);
+			line(0, "RASTER WEAVER 0.9.23 \xC2\xB7 STUDIO", C_BRAND, NVG_ALIGN_LEFT, x0 + 3.f);
 			line(0, "48 msg/s", C_SILK_DIM, NVG_ALIGN_RIGHT);
 			pair(1, "/rw/macro/1", "0.640", C_SILK);
 			pair(2, "/rw/feedback/zoom", "0.512", C_SILK);
@@ -857,7 +857,7 @@ struct MainDisplay : Screen {
 			line(0, "NO ANSWER FROM " + where, C_ERR, NVG_ALIGN_LEFT, x0 + 3.f);
 			line(0, string::f("%.0f msg/s", rate), C_SILK_DIM, NVG_ALIGN_RIGHT);
 			line(1, "Is Raster Weaver running, with OSC > Receive OSC", C_SILK);
-			line(2, string::f("on port %d turned on? (Raster Weaver 0.9.21 or later)", c.port), C_SILK);
+			line(2, string::f("on port %d turned on? (Raster Weaver 0.9.23 or later)", c.port), C_SILK);
 			line(3, "Another computer: right-click this module > Send to.", C_SILK_DIM);
 			line(4, "Values are sent anyway.", C_SILK_DIM);
 			return;
