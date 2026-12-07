@@ -7,6 +7,9 @@ talks to the app over OSC on your network, so you need no MIDI or loopback drive
 Needs Raster Weaver 0.9.23 or later. Older versions still receive the values, but they don't answer, so
 names, Learn and the connection light don't work.
 
+Raster Weaver runs on Windows and macOS. On Linux, the module drives Raster Weaver on another computer on
+your network (right-click › **Send to**).
+
 ## First run
 
 1. In Raster Weaver, open the **OSC** menu and turn on **Receive OSC on port** (default 9000).
@@ -129,6 +132,9 @@ units, `/rw/learn` while learning). Raster Weaver's user guide lists them.
 - **Nothing on another computer in Send to**: both computers must be on the same network, and some
   networks (guest Wi-Fi, for example) block the search. Type the address shown in Raster Weaver's OSC
   dialog instead.
+- **macOS asks whether Rack may find devices on the local network**: allow it to reach Raster Weaver on
+  another computer (System Settings › Privacy & Security › Local Network). Raster Weaver on the same Mac
+  works either way.
 - **To see exactly what is sent**: the module's display lists each address sent in the last few seconds,
   with its value and the message rate. Raster Weaver's OSC dialog lists what arrives. Without Raster
   Weaver, `tools/osc-listen.py` (Python 3, standard library only) prints everything that arrives on a
