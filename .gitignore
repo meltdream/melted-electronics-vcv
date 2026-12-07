@@ -1,0 +1,7 @@
+build/
+dep/
+dist/
+plugin.dll
+plugin.so
+plugin.dylib
+*.vcvplugin
